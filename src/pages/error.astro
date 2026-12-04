@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/morphism.css";
+---
+
+<BaseLayout fullPage pageTitle="Message not sent · John Emmanuel Dipol">
+  <main class="morphism-site relative flex min-h-screen items-center justify-center overflow-hidden bg-blue-300 px-6 text-slate-900 dark:bg-slate-900 dark:text-white">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <section class="card relative z-10 mx-auto max-w-xl text-center">
+      <h1 class="text-3xl font-bold">Something went wrong!</h1>
+      <div class="accent-line mt-4"></div>
+      <p class="mt-4">Please try again later.</p>
+      <a href="/" class="btn-primary mt-8 inline-block">Back to home</a>
+    </section>
+  </main>
+</BaseLayout>

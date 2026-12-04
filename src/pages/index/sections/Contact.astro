@@ -1,7 +1,7 @@
 <section id="contact" class="card">
       <h2 class="text-2xl font-bold mb-4">Let's build together!</h2>
       <div class="accent-line"></div>
-      <form action="#" class="flex flex-col gap-4 text-left">
+      <form action="/api/contact" class="flex flex-col gap-4 text-left" method="POST">
         <label for="name" class="font-semibold text-sm">Name</label>
         <input type="text" id="name" name="name" required class="inp" placeholder="Your name">
 
@@ -13,7 +13,27 @@
         <label for="message" class="font-semibold text-sm">Message</label>
         <textarea id="message" name="message" rows="5" required class="inp" placeholder="Your message..."></textarea>
 
-
+      <div class="honeypot" aria-hidden="true">
+        <label for="website">Leave this field empty</label>
+        <input
+            id="website"
+            name="website"
+            type="text"
+            tabindex="-1"
+            autocomplete="off"
+        />
+    </div>
         <button type="submit" class="btn-primary bg-yellow-500 dark:bg-yellow-500">Send Message</button>
       </form>
     </section>
+
+    <style>
+      .honeypot {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+    </style>
