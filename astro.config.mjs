@@ -17,12 +17,12 @@ export default defineConfig({
       RESEND_API_KEY: envField.string({
         context: "server",
         access: "secret",
-        optional: false,
+        optional: true,
       }),
       CONTACT_TO_EMAIL: envField.string({
         context: "server",
         access: "secret",
-        optional: false,
+        optional: true,
       }),
       RESEND_FROM_EMAIL: envField.string({
         context: "server",

@@ -38,6 +38,14 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
+## Contact form deployment
+
+Set `RESEND_API_KEY` and `CONTACT_TO_EMAIL` in the Vercel project's
+Environment Variables for each environment where the contact form should send
+email. `RESEND_FROM_EMAIL` is optional; when omitted, the form uses Resend's
+onboarding sender. Redeploy after changing environment variables. Do not commit
+secret values to the repository.
+
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
